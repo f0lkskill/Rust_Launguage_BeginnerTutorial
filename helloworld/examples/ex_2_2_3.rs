@@ -4,7 +4,7 @@
 // }
 
 fn main() {
-    let t = true;
+    let _t = true;
     let f: bool = false;
     
     if f {
