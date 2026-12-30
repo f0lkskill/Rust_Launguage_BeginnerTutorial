@@ -3,4 +3,4 @@
 [toolchain]
 channel = "stable"
 profile = "default"
-components = ["rustfmt", "clippy", "rust-analyzer"]
+components = ["rustfmt", "clippy", "rust-analyzer", "rust-src"]
