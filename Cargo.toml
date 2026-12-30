@@ -1,0 +1,11 @@
+# 根工作区：统一管理本教程仓库中自有的 Rust 包。
+# rust-by-practice 是独立的上游 git 仓库（自带自己的 Cargo 项目），不纳入本工作区。
+[workspace]
+resolver = "3"
+members = ["helloworld"]
+exclude = [
+    "rust-by-practice",
+    "rust-by-practice/practices/hello-package",
+    "rust-by-practice/practices/doc-comments",
+    "rust-by-practice/zh-CN/assets/mini-redis",
+]

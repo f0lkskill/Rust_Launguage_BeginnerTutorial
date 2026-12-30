@@ -1,0 +1,6 @@
+# 项目级 Rust 工具链声明：进入本目录（及其子目录）时 rustup 自动使用该配置。
+# 需要固定精确版本以保证可复现构建时，把 channel 改为如 "1.101.0"。
+[toolchain]
+channel = "stable"
+profile = "default"
+components = ["rustfmt", "clippy", "rust-analyzer"]
